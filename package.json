@@ -7,13 +7,15 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "deploy": "npm run build && gh-pages -d dist -b gh-pages"
   },
   "dependencies": {
     "gsap": "^3.13.0",
     "lenis": "^1.3.11"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "playwright-core": "^1.66.0",
     "typescript": "^5.7.3",
     "vite": "^6.1.0"

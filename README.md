@@ -33,7 +33,13 @@ npm run preview
 
 ## Deploy
 
-Pushes to `main` build the site and publish `dist/` to GitHub Pages via `.github/workflows/deploy.yml`.
+The production build is published to the `gh-pages` branch:
+
+```bash
+npm run deploy
+```
+
+GitHub Pages serves `https://amankumar7777.github.io/rtx-5090-editorial/`.
 
 ## Credits / disclaimer
 
