@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050604" />
+    <meta
+      name="description"
+      content="GeForce RTX 5090 — the most powerful GeForce GPU ever made. 32 GB GDDR7, 21,760 CUDA cores, Blackwell architecture. An editorial concept experience."
+    />
+    <title>GeForce RTX 5090 — Game Changer</title>
+    <link rel="canonical" href="https://amankumar7777.github.io/rtx-5090-editorial/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GeForce RTX 5090 — Game Changer" />
+    <meta
+      property="og:description"
+      content="An editorial concept experience for the most powerful GeForce GPU ever made. 32 GB GDDR7, 21,760 CUDA cores, Blackwell architecture."
+    />
+    <meta property="og:url" content="https://amankumar7777.github.io/rtx-5090-editorial/" />
+    <meta property="og:image" content="https://amankumar7777.github.io/rtx-5090-editorial/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      document.documentElement.classList.remove('no-js');
+      document.documentElement.classList.add('js');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#overview">Skip to content</a>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader__inner">
+        <div class="preloader__top mono">
+          <span>NVIDIA / GEFORCE</span>
+          <span>BLACKWELL — 2025</span>
+        </div>
+        <div class="preloader__center">
+          <p class="preloader__eyebrow mono">INITIALIZING GRAPHICS PIPELINE</p>
+          <div class="preloader__counter">
+            <span id="preloader-count">000</span><span class="preloader__pct">%</span>
+          </div>
+          <div class="preloader__bar"><span id="preloader-bar"></span></div>
+        </div>
+        <div class="preloader__bottom mono">
+          <span>32 GB GDDR7</span>
+          <span>21,760 CUDA</span>
+          <span>3,352 AI TOPS</span>
+          <span>NEURAL RENDERING / ON</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" id="cursor" aria-hidden="true">
+      <span class="cursor__label" id="cursor-label"></span>
+    </div>
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress__bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Persistent 4-corner chrome -->
+    <header class="chrome" id="site">
+      <a class="chrome__corner chrome__tl" href="#overview" aria-label="NVIDIA GeForce RTX 5090 — back to top">
+        <span class="chrome__wordmark">NVIDIA<sup>®</sup></span>
+        <span class="chrome__sub mono">GEFORCE RTX 5090</span>
+      </a>
+      <button class="chrome__corner chrome__tr chrome__menu-btn" id="menu-open" aria-expanded="false" aria-controls="menu">
+        <span class="mono">MENU</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <div class="chrome__corner chrome__bl mono chrome__hint">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="chrome__hint-line" aria-hidden="true"></span>
+      </div>
+      <div class="chrome__corner chrome__br mono chrome__status">
+        <span>BLACKWELL</span>
+        <span class="chrome__status-dot" aria-hidden="true"></span>
+        <span>32 GB GDDR7</span>
+      </div>
+    </header>
+
+    <!-- Fullscreen menu -->
+    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site navigation" aria-hidden="true" inert>
+      <div class="menu__grid">
+        <div class="menu__nav">
+          <div class="menu__top mono">
+            <span>INDEX — 01 / 07</span>
+            <button class="menu__close" id="menu-close" aria-label="Close menu">
+              <span>CLOSE</span>
+              <span class="menu-icon menu-icon--close" aria-hidden="true"><i></i><i></i></span>
+            </button>
+          </div>
+          <nav class="menu__links" aria-label="Main">
+            <a class="menu__link" href="#overview"><span class="menu__index mono">01</span><span class="menu__label" data-chars>OVERVIEW</span></a>
+            <a class="menu__link" href="#silicon"><span class="menu__index mono">02</span><span class="menu__label" data-chars>SILICON</span></a>
+            <a class="menu__link" href="#cooling"><span class="menu__index mono">03</span><span class="menu__label" data-chars>THERMAL</span></a>
+            <a class="menu__link" href="#object"><span class="menu__index mono">04</span><span class="menu__label" data-chars>THE OBJECT</span></a>
+            <a class="menu__link" href="#performance"><span class="menu__index mono">05</span><span class="menu__label" data-chars>PERFORMANCE</span></a>
+            <a class="menu__link" href="#specs"><span class="menu__index mono">06</span><span class="menu__label" data-chars>SPECIFICATIONS</span></a>
+            <a class="menu__link" href="#buy"><span class="menu__index mono">07</span><span class="menu__label" data-chars>ACQUIRE</span></a>
+          </nav>
+          <div class="menu__foot mono">
+            <span>BLACKWELL / 2025</span>
+            <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/" target="_blank" rel="noopener">NVIDIA.COM ↗</a>
+          </div>
+        </div>
+        <aside class="menu__aside" aria-label="Featured product image">
+          <figure class="menu__figure">
+            <img src="/img/gallery-2.jpg" alt="GeForce RTX 5090 Founders Edition backplate and thermal frame" width="1920" height="1080" />
+            <figcaption class="mono">
+              <span>FOUNDERS EDITION</span>
+              <span>304 × 137 × 61 MM</span>
+            </figcaption>
+          </figure>
+        </aside>
+      </div>
+    </div>
+
+    <main class="page" id="main">
+      <!-- 01 — HERO -->
+      <section class="hero" id="overview" aria-labelledby="hero-title">
+        <canvas class="hero__grid" id="hero-grid" aria-hidden="true"></canvas>
+        <div class="hero__media" aria-hidden="true">
+          <img
+            src="/img/hero-wide@2x.jpg"
+            alt=""
+            width="5120"
+            height="1540"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div class="hero__content shell">
+          <p class="hero__kicker mono">NVIDIA<sup>®</sup> GEFORCE RTX™ — BLACKWELL ARCHITECTURE</p>
+
+          <h1 class="hero__title display" id="hero-title">
+            <span class="hero__line"><span class="hero__line-inner">GEFORCE</span></span>
+            <span class="hero__line hero__line--two">
+              <span class="hero__line-inner"><em class="hero__outline">RTX</em> <span class="hero__digits">5090</span></span>
+            </span>
+          </h1>
+
+          <div class="hero__foot">
+            <div class="hero__lede">
+              <p class="hero__serif serif">Game changer.</p>
+              <p class="hero__copy">
+                The most powerful GeForce GPU ever made. 32 GB of GDDR7, 21,760 CUDA cores, and
+                Blackwell silicon built for full ray tracing and neural rendering.
+              </p>
+            </div>
+            <dl class="hero__specs mono" aria-label="Key specifications">
+              <div><dt>MEMORY</dt><dd>32 GB GDDR7</dd></div>
+              <div><dt>CUDA CORES</dt><dd>21,760</dd></div>
+              <div><dt>AI TOPS</dt><dd>3,352</dd></div>
+              <div><dt>TGP</dt><dd>575 W</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="hero__rail mono" aria-hidden="true">
+          <span class="hero__rail-index">01 — 09</span>
+          <span class="hero__rail-text">THE MOST POWERFUL GEFORCE GPU EVER MADE</span>
+        </div>
+      </section>
+
+      <!-- Ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>GAME CHANGER</span><i>◆</i><span>RTX 5090</span><i>◆</i><span>BLACKWELL</span><i>◆</i>
+          <span>32 GB GDDR7</span><i>◆</i><span>3,352 AI TOPS</span><i>◆</i><span>DLSS 4.5</span><i>◆</i>
+          <span>GAME CHANGER</span><i>◆</i><span>RTX 5090</span><i>◆</i><span>BLACKWELL</span><i>◆</i>
+          <span>32 GB GDDR7</span><i>◆</i><span>3,352 AI TOPS</span><i>◆</i><span>DLSS 4.5</span><i>◆</i>
+        </div>
+      </div>
+
+      <!-- 01 — MANIFESTO (light) -->
+      <section class="manifesto band--light" aria-labelledby="manifesto-title">
+        <div class="shell">
+          <div class="manifesto__grid">
+            <div class="manifesto__meta">
+              <p class="kicker mono">01 / MANIFESTO</p>
+              <p class="manifesto__meta-copy mono">GEFORCE RTX 5090<br />FOUNDERS EDITION<br />JANUARY 2025</p>
+              <span class="manifesto__rule" aria-hidden="true"></span>
+            </div>
+
+            <div class="manifesto__body">
+              <h2 class="manifesto__statement display" id="manifesto-title">
+                <span class="line"><span data-blur>A NEW KING</span></span>
+                <span class="line"><em class="serif">of</em> <span data-blur>4K.</span></span>
+              </h2>
+              <div class="manifesto__columns">
+                <p class="manifesto__lede">
+                  The GeForce RTX 5090 is the most powerful GeForce GPU ever made. Built on the
+                  Blackwell architecture with 32 GB of super-fast GDDR7, it gives gamers and creators
+                  the headroom to render, train, and play without compromise.
+                </p>
+                <p class="manifesto__aside">
+                  For the first time, a GeForce GPU pairs a 512-bit memory bus with neural rendering
+                  hardware engineered for the next decade of real-time graphics.
+                </p>
+              </div>
+
+              <dl class="stats">
+                <div class="stat">
+                  <dt class="mono">CUDA CORES</dt>
+                  <dd class="display"><span data-count="21760">21,760</span></dd>
+                </div>
+                <div class="stat">
+                  <dt class="mono">GDDR7 MEMORY</dt>
+                  <dd class="display"><span data-count="32">32</span><span class="stat__unit">GB</span></dd>
+                </div>
+                <div class="stat">
+                  <dt class="mono">AI TOPS</dt>
+                  <dd class="display"><span data-count="3352">3,352</span></dd>
+                </div>
+                <div class="stat">
+                  <dt class="mono">TRANSISTORS</dt>
+                  <dd class="display"><span data-count="92.2" data-decimals="1">92.2</span><span class="stat__unit">B</span></dd>
+                </div>
+              </dl>
+              <p class="manifesto__note mono">FOUNDERS EDITION REFERENCE SPECIFICATIONS — PARTNER CARDS VARY</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 — SILICON -->
+      <section class="silicon" id="silicon" aria-labelledby="silicon-title">
+        <div class="shell">
+          <div class="silicon__grid">
+            <div class="silicon__meta">
+              <p class="kicker mono">02 / SILICON</p>
+              <p class="silicon__meta-copy mono">GB202<br />TSMC 4N<br />750 MM²</p>
+              <p class="silicon__meta-big display" aria-hidden="true">92.2<span>B</span></p>
+              <p class="silicon__meta-label mono">TRANSISTORS</p>
+            </div>
+
+            <div class="silicon__body">
+              <h2 class="section-title display" id="silicon-title">
+                <span class="line"><span data-blur>BUILT ON</span></span>
+                <span class="line"><span data-blur>BLACKWELL.</span></span>
+              </h2>
+
+              <div class="silicon__intro">
+                <p>
+                  Blackwell is a generational leap: fifth-gen Tensor Cores with FP4, fourth-gen RT
+                  Cores built for Mega Geometry, and Streaming Multiprocessors optimized for neural
+                  shaders. 92.2 billion transistors. One purpose.
+                </p>
+                <p class="mono silicon__intro-note">MORE SILICON. MORE HEADROOM. NO COMPROMISE.</p>
+              </div>
+
+              <figure class="silicon__figure frame media-zoom" data-clip>
+                <img
+                  src="/img/architecture.jpg"
+                  alt="Close-up of the GB202 Blackwell GPU die and surrounding board"
+                  width="1920"
+                  height="1448"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="figure-caption mono">
+                  <span>GB202 / BLACKWELL DIE</span>
+                  <span>750 MM² / 92.2B TRANSISTORS</span>
+                </figcaption>
+              </figure>
+
+              <div class="feature-list">
+                <article class="feature">
+                  <span class="feature__index mono">01</span>
+                  <h3 class="feature__title display">5TH-GEN TENSOR CORES</h3>
+                  <p class="feature__copy">FP4 inference and DLSS 4.5 with Dynamic Multi Frame Generation. 3,352 AI TOPS.</p>
+                  <span class="feature__arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="feature">
+                  <span class="feature__index mono">02</span>
+                  <h3 class="feature__title display">4TH-GEN RT CORES</h3>
+                  <p class="feature__copy">318 RT TFLOPS and Mega Geometry for path-traced worlds at playable frame rates.</p>
+                  <span class="feature__arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="feature">
+                  <span class="feature__index mono">03</span>
+                  <h3 class="feature__title display">NEURAL SMs</h3>
+                  <p class="feature__copy">Streaming Multiprocessors redesigned for neural shaders and AI-enhanced rendering.</p>
+                  <span class="feature__arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="feature">
+                  <span class="feature__index mono">04</span>
+                  <h3 class="feature__title display">32 GB GDDR7</h3>
+                  <p class="feature__copy">A 512-bit bus and 1,792 GB/s of bandwidth for 4K, 8K, and local AI models.</p>
+                  <span class="feature__arrow" aria-hidden="true">↗</span>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 — THERMAL (pinned) -->
+      <section class="cooling" id="cooling" aria-labelledby="cooling-title">
+        <div class="cooling__pin">
+          <div class="cooling__stage">
+            <div class="cooling__plate">
+              <img
+                class="cooling__image"
+                src="/img/exploded.jpg"
+                alt="Exploded view of the RTX 5090 founders edition cooler, fans, vapor chamber and PCB"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cooling__badge" aria-hidden="true">
+                <svg class="cooling__badge-ring" viewBox="0 0 200 200" focusable="false">
+                  <defs>
+                    <path id="cooling-badge-path" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0" />
+                  </defs>
+                  <text>
+                    <textPath href="#cooling-badge-path">
+                      DUAL FLOW-THROUGH · 3D VAPOR CHAMBER · ACTIVE FINS ·
+                    </textPath>
+                  </text>
+                </svg>
+                <span class="cooling__badge-core">
+                  <span class="cooling__badge-kicker mono">FIG. 03</span>
+                  <span class="cooling__badge-value display">2×</span>
+                  <span class="cooling__badge-label mono">AIRFLOW</span>
+                </span>
+              </div>
+            </div>
+            <div class="cooling__scrim" aria-hidden="true"></div>
+
+            <div class="cooling__copy shell">
+              <p class="kicker mono">03 / THERMAL</p>
+              <h2 class="cooling__title display" id="cooling-title">
+                <span>DOUBLE</span>
+                <span>FLOW</span>
+                <span class="serif">through.</span>
+              </h2>
+              <p class="cooling__lede">
+                Advanced PCBs and a thermal design that provides double the airflow of a traditional
+                graphics card. A 3D vapor chamber with integrated heat pipes and active fins raises
+                the ceiling — the highest-performance dual-slot cooler ever made.
+              </p>
+            </div>
+
+            <div class="cooling__labels" aria-hidden="true">
+              <span class="cooling__label mono" data-cool-label><i></i>3D VAPOR CHAMBER</span>
+              <span class="cooling__label mono" data-cool-label><i></i>DUAL FLOW-THROUGH</span>
+              <span class="cooling__label mono" data-cool-label><i></i>ACTIVE FINS</span>
+              <span class="cooling__label mono" data-cool-label><i></i>2× AIRFLOW</span>
+            </div>
+
+            <dl class="cooling__stats mono">
+              <div><dt>AIRFLOW</dt><dd>2×</dd></div>
+              <div><dt>SLOTS</dt><dd>2</dd></div>
+              <div><dt>LENGTH</dt><dd>304 MM</dd></div>
+              <div><dt>TGP</dt><dd>575 W</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 — THE OBJECT -->
+      <section class="object" id="object" aria-labelledby="object-title">
+        <div class="shell">
+          <div class="object__head">
+            <p class="kicker mono">04 / THE OBJECT</p>
+            <h2 class="object__title display" id="object-title">FOUNDERS<br /><em class="serif">edition.</em></h2>
+            <p class="object__intro">
+              A unibody die-cast aluminum chassis. Two flow-through fans. A 2-slot frame that hides
+              575 watts of ambition. This is the reference card, machined to the micron.
+            </p>
+          </div>
+        </div>
+
+        <div class="dual-stage" id="dual-stage">
+          <div class="dual-stage__frame frame" data-lightbox="./img/gallery-1.jpg" data-lightbox-caption="Founders Edition — thermal frame" data-cursor="VIEW">
+            <img
+              src="/img/gallery-1.jpg"
+              alt="GeForce RTX 5090 Founders Edition viewed from the top edge"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="dual-track dual-track--outline" aria-hidden="true">
+            <span class="dual-title display">RTX 5090</span>
+          </div>
+          <div class="dual-track dual-track--solid" aria-hidden="true">
+            <span class="dual-title display">RTX 5090</span>
+          </div>
+
+          <div class="dual-stage__corner dual-stage__corner--tl mono">FIG. 01</div>
+          <div class="dual-stage__corner dual-stage__corner--br mono">304 × 137 × 61 MM</div>
+        </div>
+
+        <div class="shell">
+          <div class="object__meta mono">
+            <span>FOUNDERS EDITION / 2-SLOT</span>
+            <span>1,792 GB/s BANDWIDTH</span>
+            <span>CLICK THE FRAME TO INSPECT</span>
+          </div>
+        </div>
+
+        <!-- Gallery -->
+        <div class="gallery" id="gallery">
+          <div class="shell gallery__head">
+            <p class="kicker mono">04.1 / DETAILS</p>
+            <h3 class="gallery__title display">CLOSE<br />INSPECTION.</h3>
+            <p class="gallery__hint mono">DRAG / SCROLL — 03 FRAMES</p>
+          </div>
+
+          <div class="gallery__viewport">
+            <div class="gallery__track">
+              <figure class="gallery__slide" data-cursor="VIEW">
+                <div class="gallery__media frame" data-lightbox="./img/gallery-1.jpg" data-lightbox-caption="Thermal frame — 01">
+                  <img src="/img/gallery-1.jpg" alt="Close-up of the RTX 5090 thermal frame and GEFORCE RTX wordmark" width="1920" height="1080" loading="lazy" decoding="async" />
+                </div>
+                <figcaption class="gallery__cap mono">
+                  <span class="gallery__num">01</span>
+                  <span class="gallery__name">THERMAL FRAME</span>
+                  <span class="gallery__desc">Die-cast aluminum, dual flow-through.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery__slide" data-cursor="VIEW">
+                <div class="gallery__media frame" data-lightbox="./img/gallery-2.jpg" data-lightbox-caption="Backplate — 02">
+                  <img src="/img/gallery-2.jpg" alt="Close-up of the RTX 5090 backplate and exhaust vents" width="1920" height="1080" loading="lazy" decoding="async" />
+                </div>
+                <figcaption class="gallery__cap mono">
+                  <span class="gallery__num">02</span>
+                  <span class="gallery__name">BACKPLATE</span>
+                  <span class="gallery__desc">CNC-machined. Functional exhaust.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery__slide" data-cursor="VIEW">
+                <div class="gallery__media frame" data-lightbox="./img/gallery-3.jpg" data-lightbox-caption="Dual fans — 03">
+                  <img src="/img/gallery-3.jpg" alt="Close-up of the two axial fans on the RTX 5090" width="1920" height="1080" loading="lazy" decoding="async" />
+                </div>
+                <figcaption class="gallery__cap mono">
+                  <span class="gallery__num">03</span>
+                  <span class="gallery__name">DUAL FANS</span>
+                  <span class="gallery__desc">Two 13-blade axial fans. 0 dB idle.</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 — PERFORMANCE -->
+      <section class="performance" id="performance" aria-labelledby="performance-title">
+        <div class="shell">
+          <div class="performance__head">
+            <p class="kicker mono">05 / PERFORMANCE</p>
+            <h2 class="section-title display" id="performance-title">
+              <span class="line"><span data-blur>BUILT TO</span></span>
+              <span class="line"><em class="serif">overpower.</em></span>
+            </h2>
+            <p class="performance__lede">
+              4K max settings, full ray tracing, DLSS 4.5. This is what the top of the stack looks
+              like — measured against the card it replaced.
+            </p>
+          </div>
+
+          <div class="charts" aria-label="Performance comparison between RTX 5090 and RTX 4090">
+            <div class="chart">
+              <div class="chart__head mono">
+                <span>4K / RT OVERDRIVE / DLSS 4.5</span>
+                <span class="chart__legend"><i class="dot dot--5090"></i>RTX 5090 <i class="dot dot--4090"></i>RTX 4090</span>
+              </div>
+              <div class="chart__rows">
+                <div class="chart__row">
+                  <span class="chart__label mono">RTX 5090</span>
+                  <div class="chart__track"><span class="chart__bar chart__bar--accent" data-bar="100"></span></div>
+                  <span class="chart__value display" data-count="2" data-decimals="0" data-suffix="×">2×</span>
+                </div>
+                <div class="chart__row">
+                  <span class="chart__label mono">RTX 4090</span>
+                  <div class="chart__track"><span class="chart__bar" data-bar="50"></span></div>
+                  <span class="chart__value display">1×</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart">
+              <div class="chart__head mono">
+                <span>AI TOPS / FP4 INFERENCE</span>
+                <span>HIGHER IS BETTER</span>
+              </div>
+              <div class="chart__rows">
+                <div class="chart__row">
+                  <span class="chart__label mono">RTX 5090</span>
+                  <div class="chart__track"><span class="chart__bar chart__bar--accent" data-bar="100"></span></div>
+                  <span class="chart__value display" data-count="3352">3,352</span>
+                </div>
+                <div class="chart__row">
+                  <span class="chart__label mono">RTX 4090</span>
+                  <div class="chart__track"><span class="chart__bar" data-bar="39.4"></span></div>
+                  <span class="chart__value display">1,321</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart">
+              <div class="chart__head mono">
+                <span>RAY TRACING TFLOPS</span>
+                <span>HIGHER IS BETTER</span>
+              </div>
+              <div class="chart__rows">
+                <div class="chart__row">
+                  <span class="chart__label mono">RTX 5090</span>
+                  <div class="chart__track"><span class="chart__bar chart__bar--accent" data-bar="100"></span></div>
+                  <span class="chart__value display" data-count="318">318</span>
+                </div>
+                <div class="chart__row">
+                  <span class="chart__label mono">RTX 4090</span>
+                  <div class="chart__track"><span class="chart__bar" data-bar="60"></span></div>
+                  <span class="chart__value display">191</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="performance__foot mono">
+            RTX 5090 vs RTX 4090. 4K relative performance based on NVIDIA data with DLSS Multi Frame
+            Generation, max settings and RT Overdrive; actual results vary by game, settings and
+            system. AI TOPS: FP4. RT TFLOPS: peak.
+          </p>
+
+          <div class="quotes">
+            <blockquote class="quote">
+              <p class="quote__text serif">“A new king of 4K.”</p>
+              <cite class="mono">THE VERGE</cite>
+            </blockquote>
+            <blockquote class="quote">
+              <p class="quote__text serif">“The best there is.”</p>
+              <cite class="mono">TECHRADAR</cite>
+            </blockquote>
+            <blockquote class="quote">
+              <p class="quote__text serif">“Glorious performance.”</p>
+              <cite class="mono">PC GAMER</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 — ECOSYSTEM -->
+      <section class="ecosystem" aria-labelledby="ecosystem-title">
+        <div class="ecosystem__media" aria-hidden="true">
+          <img src="/img/games.jpg" alt="" width="2560" height="980" loading="lazy" decoding="async" />
+        </div>
+        <div class="ecosystem__scrim" aria-hidden="true"></div>
+        <div class="shell ecosystem__content">
+          <p class="kicker mono">06 / ECOSYSTEM</p>
+          <h2 class="ecosystem__title display" id="ecosystem-title">
+            <span>RTX.</span>
+            <span><em class="serif">it's</em> ON.</span>
+          </h2>
+          <div class="ecosystem__foot">
+            <p class="ecosystem__stat display"><span data-count="800">800</span><sup>+</sup></p>
+            <p class="ecosystem__copy">
+              games and applications use RTX — path tracing, DLSS, Reflex, and AI acceleration.
+              The 5090 is the fastest way to run all of it.
+            </p>
+            <a class="text-link mono" href="https://www.nvidia.com/en-us/geforce/rtx/" target="_blank" rel="noopener">
+              EXPLORE RTX GAMES <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 — SPECIFICATIONS (light) -->
+      <section class="specs band--light" id="specs" aria-labelledby="specs-title">
+        <div class="shell">
+          <div class="specs__head">
+            <p class="kicker mono">07 / SPECIFICATIONS</p>
+            <h2 class="specs__title display" id="specs-title">THE FINE<br /><em class="serif">print.</em></h2>
+            <p class="specs__note mono">GEFORCE RTX 5090 · FOUNDERS EDITION · REFERENCE DESIGN</p>
+          </div>
+
+          <div class="specs__table" role="table" aria-label="GeForce RTX 5090 specifications">
+            <div class="specs__row specs__row--head mono" role="row">
+              <span role="columnheader">SPECIFICATION</span>
+              <span role="columnheader">VALUE</span>
+              <span role="columnheader">DETAIL</span>
+            </div>
+            <div class="specs__row" role="row"><span role="cell">Architecture</span><span role="cell">Blackwell</span><span class="mono" role="cell">GB202</span></div>
+            <div class="specs__row" role="row"><span role="cell">CUDA cores</span><span role="cell">21,760</span><span class="mono" role="cell">170 SMs</span></div>
+            <div class="specs__row" role="row"><span role="cell">Tensor cores</span><span role="cell">5th generation</span><span class="mono" role="cell">3,352 AI TOPS (FP4)</span></div>
+            <div class="specs__row" role="row"><span role="cell">Ray tracing cores</span><span role="cell">4th generation</span><span class="mono" role="cell">318 TFLOPS</span></div>
+            <div class="specs__row" role="row"><span role="cell">Boost clock</span><span role="cell">2.41 GHz</span><span class="mono" role="cell">Gaming clock</span></div>
+            <div class="specs__row" role="row"><span role="cell">Base clock</span><span role="cell">2.01 GHz</span><span class="mono" role="cell">Reference</span></div>
+            <div class="specs__row" role="row"><span role="cell">Memory</span><span role="cell">32 GB GDDR7</span><span class="mono" role="cell">28 Gbps</span></div>
+            <div class="specs__row" role="row"><span role="cell">Memory interface</span><span role="cell">512-bit</span><span class="mono" role="cell">1,792 GB/s bandwidth</span></div>
+            <div class="specs__row" role="row"><span role="cell">Interface</span><span role="cell">PCIe 5.0 ×16</span><span class="mono" role="cell">Resizable BAR</span></div>
+            <div class="specs__row" role="row"><span role="cell">Display outputs</span><span role="cell">3× DP 2.1b · 1× HDMI 2.1b</span><span class="mono" role="cell">Up to 4 displays</span></div>
+            <div class="specs__row" role="row"><span role="cell">Max resolution</span><span role="cell">4K 480 Hz / 8K 165 Hz</span><span class="mono" role="cell">With DSC</span></div>
+            <div class="specs__row" role="row"><span role="cell">Total graphics power</span><span role="cell">575 W</span><span class="mono" role="cell">Recommended PSU: 1,000 W</span></div>
+            <div class="specs__row" role="row"><span role="cell">Power connector</span><span role="cell">1× 600 W Gen 5</span><span class="mono" role="cell">or 4× PCIe 8-pin</span></div>
+            <div class="specs__row" role="row"><span role="cell">Dimensions</span><span role="cell">304 × 137 × 61 mm</span><span class="mono" role="cell">2-slot · SFF-ready</span></div>
+            <div class="specs__row" role="row"><span role="cell">Launch</span><span role="cell">January 30, 2025</span><span class="mono" role="cell">Founders Edition</span></div>
+            <div class="specs__row" role="row"><span role="cell">MSRP</span><span role="cell">$1,999</span><span class="mono" role="cell">USD, at launch</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 — BUY -->
+      <section class="buy" id="buy" aria-labelledby="buy-title">
+        <div class="shell">
+          <div class="buy__grid">
+            <div class="buy__copy">
+              <p class="kicker mono">08 / ACQUIRE</p>
+              <h2 class="buy__title display" id="buy-title">MAKE IT<br /><em class="serif">real.</em></h2>
+              <p class="buy__lede">
+                The fastest GeForce ever built is waiting for a case, a 1,000 W power supply, and
+                something unreasonable to render.
+              </p>
+              <div class="buy__links">
+                <a class="btn btn--solid" href="https://marketplace.nvidia.com/en-us/consumer/graphics-cards/?gpu=RTX%205090" target="_blank" rel="noopener" data-cursor="BUY">
+                  <span>FIND A RETAILER</span><span aria-hidden="true">↗</span>
+                </a>
+                <a class="btn" href="#specs"><span>FULL SPECIFICATIONS</span><span aria-hidden="true">↓</span></a>
+              </div>
+            </div>
+
+            <aside class="buy__panel" aria-label="Purchase details">
+              <div class="buy__media">
+                <img src="/img/og.jpg" alt="GeForce RTX 5090 Founders Edition on a green sculpted background" width="1200" height="630" loading="lazy" decoding="async" />
+              </div>
+              <div class="buy__panel-inner">
+                <p class="mono buy__panel-kicker">NVIDIA GEFORCE</p>
+                <h3 class="buy__product display">RTX 5090</h3>
+                <p class="mono buy__edition">FOUNDERS EDITION / 32 GB GDDR7</p>
+                <div class="buy__price">
+                  <span class="mono">STARTING AT</span>
+                  <span class="display">$1,999</span>
+                </div>
+                <ul class="buy__facts mono">
+                  <li>21,760 CUDA CORES</li>
+                  <li>3,352 AI TOPS</li>
+                  <li>575 W TGP</li>
+                  <li>2-SLOT / 304 MM</li>
+                </ul>
+                <p class="buy__fine mono">
+                  Availability and pricing vary by region and add-in-card partner. Power supply
+                  recommendation based on a Ryzen 9 9950X system.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="shell">
+            <div class="footer__grid">
+              <div class="footer__brand">
+                <p class="footer__wordmark">NVIDIA<sup>®</sup></p>
+                <p class="mono footer__brand-sub">GEFORCE RTX 5090<br />BLACKWELL / 2025</p>
+              </div>
+              <nav class="footer__nav mono" aria-label="Footer">
+                <a href="#overview">OVERVIEW</a>
+                <a href="#silicon">SILICON</a>
+                <a href="#cooling">THERMAL</a>
+                <a href="#object">OBJECT</a>
+                <a href="#performance">PERFORMANCE</a>
+                <a href="#specs">SPECS</a>
+              </nav>
+              <div class="footer__ext mono">
+                <a href="https://www.nvidia.com/en-us/geforce/" target="_blank" rel="noopener">GEFORCE ↗</a>
+                <a href="https://www.nvidia.com/en-us/geforce/technologies/dlss/" target="_blank" rel="noopener">DLSS ↗</a>
+                <a href="https://www.nvidia.com/en-us/studio/" target="_blank" rel="noopener">STUDIO ↗</a>
+              </div>
+            </div>
+
+            <div class="footer__legal mono">
+              <p>
+                Independent concept experience. NVIDIA, GeForce, GeForce RTX, Blackwell and DLSS are
+                trademarks of NVIDIA Corporation. Product imagery © NVIDIA Corporation. This site is
+                not affiliated with or endorsed by NVIDIA.
+              </p>
+              <p>DESIGN / BUILD — FRONTEND STUDY, 2026</p>
+            </div>
+
+            <p class="footer__mega display" aria-hidden="true">5090</p>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+      <button class="lightbox__close mono" id="lightbox-close" aria-label="Close image viewer">CLOSE ✕</button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption class="mono" id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
